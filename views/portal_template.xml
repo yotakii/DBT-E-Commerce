@@ -1,0 +1,13 @@
+<odoo>
+    <template id="influencer_portal_template" name="Influencer Portal">
+        <t t-call="web.html_container">
+            <t t-call="web.assets_backend"/>
+            <div class="container mt-4">
+                <h1>Influencer Portal</h1>
+                <div class="alert alert-info">
+                    This is the influencer portal template. It will be extended for mobile app API integration.
+                </div>
+            </div>
+        </t>
+    </template>
+</odoo>

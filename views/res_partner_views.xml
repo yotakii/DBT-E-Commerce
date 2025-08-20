@@ -1,0 +1,37 @@
+<odoo>
+    <record id="view_partner_form_influencer" model="ir.ui.view">
+        <field name="name">res.partner.form.influencer</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='internal_notes']" position="inside">
+                <group string="Influencer">
+                    <field name="is_influencer"/>
+
+                    <group string="Coupon Programs">
+                        <field name="coupon_program_ids" readonly="1">
+                            <tree>
+                                <field name="name"/>
+                                <field name="active"/>
+                                <field name="program_type"/>
+                                <field name="reward_type"/>
+                            </tree>
+                        </field>
+                    </group>
+
+                    <group string="Rewards">
+                        <field name="influencer_reward_ids" readonly="1">
+                            <tree>
+                                <field name="name"/>
+                                <field name="reward_date"/>
+                                <field name="reward_amount"/>
+                                <field name="state"/>
+                                <field name="payout_date"/>
+                            </tree>
+                        </field>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

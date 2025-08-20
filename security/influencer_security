@@ -1,0 +1,8 @@
+<odoo>
+  <record id="rule_influencer_rewards_portal" model="ir.rule">
+    <field name="name">Influencer can see only own rewards</field>
+    <field name="model_id" ref="model_influencer_reward"/>
+    <field name="groups" eval="[(4, ref('base.group_portal'))]"/>
+    <field name="domain_force">[('influencer_id','=',user.partner_id.id)]</field>
+  </record>
+</odoo>

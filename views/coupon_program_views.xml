@@ -1,0 +1,23 @@
+<odoo>
+    <record id="view_coupon_program_form_inherit" model="ir.ui.view">
+        <field name="name">coupon.program.form.inherit</field>
+        <field name="model">coupon.program</field>
+        <field name="inherit_id" ref="sale_coupon.view_coupon_program_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='program_type']/.." position="after">
+                <field name="influencer_id" widget="many2one"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_coupon_program_tree_inherit" model="ir.ui.view">
+        <field name="name">coupon.program.tree.inherit</field>
+        <field name="model">coupon.program</field>
+        <field name="inherit_id" ref="sale_coupon.view_coupon_program_tree"/>
+        <field name="arch" type="xml">
+            <field name="name" position="after">
+                <field name="influencer_id"/>
+            </field>
+        </field>
+    </record>
+</odoo>
